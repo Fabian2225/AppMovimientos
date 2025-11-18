@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516231800705",
+    "project_id": "app-movimientos",
+    "storage_bucket": "app-movimientos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516231800705:android:50dd073e2e3f263738aa80",
+        "android_client_info": {
+          "package_name": "com.example.appmovimientos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnsUqWlFzg8UKZic50WyYn_4NrcIbN9qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
